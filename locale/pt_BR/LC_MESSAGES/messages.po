@@ -1,0 +1,574 @@
+# Traducao para portugues brasileiro do Screaming Strike 2.
+# Feita por Mestre (Muse) para Daiane Janing, 2026-12-27.
+msgid ""
+msgstr ""
+"Project-Id-Version: screamingStrike 2.07\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-09-26 21:52+0900\n"
+"PO-Revision-Date: 2026-12-27 10:20-0300\n"
+"Last-Translator: Mestre (Muse) para Daiane Janing\n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+#: collection.py:216
+msgid "Use your left and right arrows to brows your collections, then press enter to make your unlocked one scream. You can move through your unlocked items with shift + left or right. To play with pitch changing, hold down up and down arrows. Press escape when you're satisfied."
+msgstr "Use as setas esquerda e direita para navegar pelas suas coleções, depois aperte Enter para fazer a desbloqueada gritar. Você pode passar pelos itens desbloqueados com Shift + esquerda ou direita. Para brincar de mudar o tom, segure as setas para cima e para baixo. Aperte Escape quando estiver satisfeito."
+
+#: collection.py:272
+msgid "Unlocked"
+msgstr "Desbloqueado"
+
+#: collection.py:275
+msgid "Locked"
+msgstr "Bloqueado"
+
+#: collection.py:277
+#, python-format
+msgid "No.%(no)d, %(status)s, %(plays)d"
+msgstr "Nº %(no)d, %(status)s, %(plays)d"
+
+#: gameField.py:26
+#, python-format
+msgid "Game started at %(startedtime)s!"
+msgstr "A partida começou em %(startedtime)s!"
+
+#: gameField.py:62
+#, python-format
+msgid "Playing: %(mode)s, high score: %(highscore)d."
+msgstr "Jogando: %(mode)s, recorde: %(highscore)d."
+
+#: gameField.py:64
+msgid " mode"
+msgstr " modo"
+
+#: gameField.py:90
+#, python-format
+msgid "Game over! Final score: %(score)d"
+msgstr "Fim de jogo! Pontuação final: %(score)d"
+
+#: gameField.py:133
+#, python-format
+msgid "Leveled up to %(newlevel)d! (Accuracy %(accuracy).1f%%, with %(lives)d hp remaining)"
+msgstr "Subiu para o nível %(newlevel)d! (Precisão de %(accuracy).1f%%, com %(lives)d hp restando)"
+
+#: gameField.py:170
+msgid "Game aborted."
+msgstr "Partida abortada."
+
+#: gameField.py:187
+msgid "Activating destruction!"
+msgstr "Ativando destruição!"
+
+#: gameField.py:199
+msgid "End destruction!"
+msgstr "Fim da destruição!"
+
+#: gameModes.py:58
+#, python-format
+msgid "Hit! (speed %(speed)d, distance %(distance)d, penetration bonus added)"
+msgstr "Acertou! (velocidade %(speed)d, distância %(distance)d, bônus de penetração adicionado)"
+
+#: gameModes.py:60
+#, python-format
+msgid "Hit! (speed %(speed)d, distance %(distance)d)"
+msgstr "Acertou! (velocidade %(speed)d, distância %(distance)d)"
+
+#: gameModes.py:222
+#, python-format
+msgid "Hit! (speed %(speed)d, burden %(burden)d, %(boost)sx boost)"
+msgstr "Acertou! (velocidade %(speed)d, fardo %(burden)d, impulso de %(boost)sx)"
+
+#: gameModes.py:304
+#, python-format
+msgid "Highest boost: %(boost)sx"
+msgstr "Maior impulso: %(boost)sx"
+
+#: gameResult.py:36
+msgid "minute"
+msgstr "minuto"
+
+#: gameResult.py:36
+msgid "minutes"
+msgstr "minutos"
+
+#: gameResult.py:37
+msgid "second"
+msgstr "segundo"
+
+#: gameResult.py:37
+msgid "seconds"
+msgstr "segundos"
+
+#: gameResult.py:38
+#, python-format
+msgid "%(min)d %(minunit)s and %(sec)d %(secunit)s"
+msgstr "%(min)d %(minunit)s e %(sec)d %(secunit)s"
+
+#: item.py:66
+#, python-format
+msgid "A \"%(item)s\" item fell on the ground and shattered into peaces!"
+msgstr "Um item \"%(item)s\" caiu no chão e se espatifou em pedaços!"
+
+#: item.py:70
+#, python-format
+msgid "Obtained a \"%(item)s\" item!"
+msgstr "Você pegou um item \"%(item)s\"!"
+
+#: item.py:95
+#, python-format
+msgid "A \"%(item)s\" item was shattered into peaces!"
+msgstr "Um item \"%(item)s\" foi espatifado em pedaços!"
+
+#: itemEffects.py:34
+#, python-format
+msgid "A new \"%(item)s\" effect is starting!"
+msgstr "Um novo efeito de \"%(item)s\" está começando!"
+
+#: itemEffects.py:41
+#, python-format
+msgid "One of your \"%(item)s\" effects is ending!"
+msgstr "Um dos seus efeitos de \"%(item)s\" está terminando!"
+
+#: itemEffects.py:49
+#, python-format
+msgid "Your \"%(item)s\" effect has been extended for %(extended)d milliseconds! (now %(newtime)d)"
+msgstr "Seu efeito de \"%(item)s\" foi estendido por %(extended)d milissegundos! (agora %(newtime)d)"
+
+#: itemEffects.py:57
+#, python-format
+msgid "%(name)s: %(sec).2f seconds left"
+msgstr "%(name)s: %(sec).2f segundos restantes"
+
+#: player.py:137
+#, python-format
+msgid "%(hits)d consecutive hits bonus!"
+msgstr "Bônus de %(hits)d acertos seguidos!"
+
+#: player.py:148
+#, python-format
+msgid "%(misses)d consecutive misses penalty!"
+msgstr "Penalidade de %(misses)d erros seguidos!"
+
+#: player.py:246
+#, python-format
+msgid "This effect will be used when it's necessary! (Remaining %(r)d)"
+msgstr "Este efeito será usado quando for necessário! (Restam %(r)d)"
+
+#: player.py:250
+#, python-format
+msgid "Extra life! (now %(lives)d lives)"
+msgstr "Vida extra! (total de vidas: %(lives)d)"
+
+#: player.py:279
+#, python-format
+msgid "The effective range of your Punch is now %(range)d (from %(from)d)"
+msgstr "O alcance do seu Soco agora é %(range)d (era %(from)d)"
+
+#: player.py:290
+#, python-format
+msgid "The speed of your punch is now %(speed)d milliseconds (from %(from)d)"
+msgstr "A velocidade do seu soco agora é %(speed)d milissegundos (era %(from)d)"
+
+#: player.py:301
+msgid "Your punches now penetrate enemies and items!"
+msgstr "Seus socos agora atravessam inimigos e itens!"
+
+#: player.py:303
+msgid "Your punches no longer penetrate enemies and items!"
+msgstr "Seus socos não atravessam mais inimigos e itens!"
+
+#: player.py:327
+msgid "You're about to be attacked, but you have a counter!"
+msgstr "Você está prestes a ser atacado, mas tem um contra-ataque!"
+
+#: player.py:333
+#, python-format
+msgid "You've been slapped! (%(lives)d HP remaining)"
+msgstr "Você levou um tapa! (%(lives)d HP restando)"
+
+#: player.py:339
+msgid "Game over!"
+msgstr "Fim de jogo!"
+
+#: player.py:356
+msgid "added"
+msgstr "somados"
+
+#: player.py:358
+msgid "subtracted"
+msgstr "subtraídos"
+
+#: player.py:359
+#, python-format
+msgid "Point: %(added).1f %(changestr)s (%(total).1f)"
+msgstr "Pontos: %(added).1f %(changestr)s (%(total).1f)"
+
+#: ssAppMain.py:184
+msgid "Normal mode"
+msgstr "Modo normal"
+
+#: ssAppMain.py:185
+msgid "Arcade mode"
+msgstr "Modo arcade"
+
+#: ssAppMain.py:186
+msgid "Classic mode"
+msgstr "Modo clássico"
+
+#: ssAppMain.py:187
+msgid "Burden mode"
+msgstr "Modo fardo"
+
+#: ssAppMain.py:196
+msgid "Main menu. Use your up and down arrows to choose an option, then press enter to confirm"
+msgstr "Menu principal. Use as setas para cima e para baixo para escolher uma opção, depois aperte Enter para confirmar"
+
+#: ssAppMain.py:199
+msgid "Collection"
+msgstr "Coleção"
+
+#: ssAppMain.py:200
+msgid "View the scoreboard"
+msgstr "Ver o placar"
+
+#: ssAppMain.py:201
+msgid "Read the manual"
+msgstr "Ler o manual"
+
+#: ssAppMain.py:202
+msgid "Erase data"
+msgstr "Apagar dados"
+
+#: ssAppMain.py:203
+msgid "Options"
+msgstr "Opções"
+
+#: ssAppMain.py:204
+msgid "Quit"
+msgstr "Sair"
+
+#: ssAppMain.py:227
+#, python-format
+msgid "Update checking is disabled in this build of %(gamename)s."
+msgstr "A verificação de atualizações está desativada nesta versão do %(gamename)s."
+
+#: ssAppMain.py:229
+#, python-format
+msgid "There was an error while retrieving software update information (%(error)s). Please try again later."
+msgstr "Houve um erro ao buscar informações de atualização (%(error)s). Tente novamente mais tarde."
+
+#: ssAppMain.py:232
+msgid "You're playing the latest version! When a new update is found, you will be notified here."
+msgstr "Você está jogando a versão mais recente! Quando uma nova atualização for encontrada, você será avisado aqui."
+
+#: ssAppMain.py:235
+msgid "There is a new version of the game! Press enter here to download it."
+msgstr "Há uma nova versão do jogo! Aperte Enter aqui para baixar."
+
+#: ssAppMain.py:248
+#, python-format
+msgid "Downloading the new version (%(current)dK/%(total)dK (%(percent)d%%)"
+msgstr "Baixando a nova versão (%(current)dK/%(total)dK (%(percent)d%%)"
+
+#: ssAppMain.py:254
+#, python-format
+msgid "The new version has been downloaded to %(location)s."
+msgstr "A nova versão foi baixada para %(location)s."
+
+#: ssAppMain.py:256
+#, python-format
+msgid "Failed to download the new update (%(reason)s). Press enter to retry."
+msgstr "Falha ao baixar a nova atualização (%(reason)s). Aperte Enter para tentar de novo."
+
+#: ssAppMain.py:304
+#, python-format
+msgid "This build of %(gamename)s doesn't have download location set."
+msgstr "Nesta versão do %(gamename)s, o local de download não está definido."
+
+#: ssAppMain.py:307
+msgid "Select the folder where you want to download the installer."
+msgstr "Selecione a pasta onde você quer baixar o instalador."
+
+#: ssAppMain.py:314
+msgid "Warning"
+msgstr "Aviso"
+
+#: ssAppMain.py:314
+msgid " already exists. Do you want to overwrite?"
+msgstr " já existe. Quer substituir?"
+
+#: ssAppMain.py:357
+#, python-format
+msgid "This is the new standard mode of %(gamename)s. Use your left and right arrows to move to the same position as an enemy and spacebar to punch! But remember, they need to be close enough to be hit by your fist. Compared to the previous version, you get bonus points when leveling up. Also, you have chances to get bonuses if you achieve more than 5 consecutive hits!"
+msgstr "Este é o novo modo padrão do %(gamename)s. Use as setas esquerda e direita para ir para a mesma posição do inimigo e a barra de espaço para socar! Mas lembre-se: eles precisam estar perto o bastante para o seu punho alcançar. Comparado à versão anterior, você ganha pontos de bônus ao subir de nível. E também pode ganhar bônus se conseguir mais de 5 acertos seguidos!"
+
+#: ssAppMain.py:361
+#, python-format
+msgid "This is the new arcade mode of %(gamename)s! From the new version, items that fall faster are more likely to be good, and slower ones are more likely to be bad. You can obtain an item by punching it, or destroy it by combining your up arrow when punching. Carefully choose which item to obtain!"
+msgstr "Este é o novo modo arcade do %(gamename)s! Na nova versão, itens que caem mais rápido têm mais chance de serem bons, e os mais lentos, de serem ruins. Você pode pegar um item socando ele, ou destruir ele combinando a seta para cima ao socar. Escolha com cuidado qual item pegar!"
+
+#: ssAppMain.py:364
+msgid "This is the old-fashioned game mode! You don't get bonuses based on accuracy, so you can punch, punch, punch punch punch and punch! This mode has a sharper levelup curb, meaning that you can collect screams really fast!"
+msgstr "Este é o modo de jogo clássico! Você não ganha bônus baseados na precisão, então pode socar, socar, socar, socar, socar e socar! Este modo tem uma curva de subida de nível mais afiada, ou seja, você coleciona gritos rapidinho!"
+
+#: ssAppMain.py:366
+msgid "Welcome to this new and exciting burden mode! In this mode, every item gives you a nasty effect, and each nasty effect boosts points you gain! Guess what? The more you torture yourself, the more point boost you get! Oh, but if you die because of your own torturous act, hahahahahaha, you stupid! Good luck!"
+msgstr "Bem-vindo a este novo e empolgante modo fardo! Neste modo, todo item te dá um efeito ruim, e cada efeito ruim aumenta os pontos que você ganha! Sabe o que é? Quanto mais você se tortura, mais impulso de pontos você ganha! Ah, mas se você morrer pelo seu próprio ato de tortura, hahahahahaha, seu bobo! Boa sorte!"
+
+#: ssAppMain.py:374
+#, python-format
+msgid "Tip: %s (Press enter to close this tip)"
+msgstr "Dica: %s (Aperte Enter para fechar esta dica)"
+
+#: ssAppMain.py:383
+msgid "Please select the game mode to view"
+msgstr "Selecione o modo de jogo para ver"
+
+#: ssAppMain.py:385
+msgid "Back"
+msgstr "Voltar"
+
+#: ssAppMain.py:401
+#, python-format
+msgid "This build of %(gamename)s does not support scoreboard viewing."
+msgstr "Esta versão do %(gamename)s não suporta a visualização do placar."
+
+#: ssAppMain.py:404
+#, python-format
+msgid "Score table for %(mode)s"
+msgstr "Tabela de pontuações do modo %(mode)s"
+
+#: ssAppMain.py:423
+#, python-format
+msgid "The manual written in the selected language doesn't seem to exist. If you can write one and contribute, please create %(filename)s and contact the developer."
+msgstr "O manual escrito no idioma selecionado parece não existir. Se você puder escrever um e contribuir, crie o arquivo %(filename)s e entre em contato com o desenvolvedor."
+
+#: ssAppMain.py:429
+msgid "Use your up and down arrows to read the manual. You can navigate to each section by using shortcut keys 1 to 9. Press escape to close"
+msgstr "Use as setas para cima e para baixo para ler o manual. Você pode navegar até cada seção usando as teclas de atalho de 1 a 9. Aperte Escape para fechar"
+
+#: ssAppMain.py:449
+msgid "Select the data to erase"
+msgstr "Selecione os dados para apagar"
+
+#: ssAppMain.py:449
+msgid "Highscores"
+msgstr "Recordes"
+
+#: ssAppMain.py:449
+msgid "Collections"
+msgstr "Coleções"
+
+#: ssAppMain.py:459
+msgid "Hold shift and enter to erase."
+msgstr "Segure Shift e Enter para apagar."
+
+#: ssAppMain.py:464
+msgid "Your highscores are all reset!"
+msgstr "Seus recordes foram todos zerados!"
+
+#: ssAppMain.py:468
+msgid "Your collections are all reset!"
+msgstr "Suas coleções foram todas zeradas!"
+
+#: ssAppMain.py:479
+msgid "Options Menu, use your up and down arrows to choose an option, left and right arrows to change values, enter to save or escape to discard changes"
+msgstr "Menu de opções, use as setas para cima e para baixo para escolher uma opção, as setas esquerda e direita para mudar os valores, Enter para salvar ou Escape para descartar as alterações"
+
+#: ssAppMain.py:480
+msgid "Background music volume"
+msgstr "Volume da música de fundo"
+
+#: ssAppMain.py:481
+msgid "Left panning limit"
+msgstr "Limite do panorama esquerdo"
+
+#: ssAppMain.py:482
+msgid "Right panning limit."
+msgstr "Limite do panorama direito."
+
+#: ssAppMain.py:483
+msgid "Item announcement voice"
+msgstr "Voz de anúncio dos itens"
+
+#: ssAppMain.py:484
+msgid "Language (restart to apply)"
+msgstr "Idioma (reinicie para aplicar)"
+
+#: ssAppMain.py:498
+msgid "Changes discarded."
+msgstr "Alterações descartadas."
+
+#: ssAppMain.py:503
+msgid "Settings saved"
+msgstr "Configurações salvas"
+
+#: ssAppMain.py:572
+#, python-format
+msgid "%(voice)s cannot be loaded."
+msgstr "%(voice)s não pôde ser carregada."
+
+#: ssAppMain.py:604
+#, python-format
+msgid "%(playmode)s, high score %(highscore)s, start!"
+msgstr "%(playmode)s, recorde %(highscore)s, começar!"
+
+#: ssAppMain.py:648
+msgid "Game paused"
+msgstr "Jogo pausado"
+
+#: ssAppMain.py:649
+msgid "Press enter or escape to resume. Use your up and down arrows to view current stats."
+msgstr "Aperte Enter ou Escape para continuar. Use as setas para cima e para baixo para ver as estatísticas atuais."
+
+#: ssAppMain.py:650
+#, python-format
+msgid "Score: %(score)d"
+msgstr "Pontuação: %(score)d"
+
+#: ssAppMain.py:652
+#, python-format
+msgid "You are updating your high score. Currently plus %(distance)d (last: %(last)d)"
+msgstr "Você está superando seu recorde. No momento, mais %(distance)d (último: %(last)d)"
+
+#: ssAppMain.py:654
+#, python-format
+msgid "Punches: %(punches)d, hits: %(hits)d, accuracy: %(accuracy).2f%%"
+msgstr "Socos: %(punches)d, acertos: %(hits)d, precisão: %(accuracy).2f%%"
+
+#: ssAppMain.py:656
+#, python-format
+msgid "This game is currently lasting for %(time)s."
+msgstr "Esta partida está durando %(time)s."
+
+#: ssAppMain.py:657
+#, python-format
+msgid "Level: %(level)d, player HP: %(hp)d."
+msgstr "Nível: %(level)d, HP do jogador: %(hp)d."
+
+#: ssAppMain.py:659
+#, python-format
+msgid "You have %(amount)d stored destructions. You will be protected automatically instead of consuming these."
+msgstr "Você tem %(amount)d destruições guardadas. Você será protegido automaticamente em vez de consumi-las."
+
+#: ssAppMain.py:662
+#, python-format
+msgid "Active item effects: %(fx)d"
+msgstr "Efeitos de itens ativos: %(fx)d"
+
+#: ssAppMain.py:666
+msgid "-- Last 10 logs --"
+msgstr "-- Últimos 10 registros --"
+
+#: ssAppMain.py:697
+msgid "collection"
+msgstr "coleção"
+
+#: ssAppMain.py:697
+msgid "collections"
+msgstr "coleções"
+
+#: ssAppMain.py:698
+#, python-format
+msgid "Unlocked %(number)d %(collection)s!"
+msgstr "Desbloqueou %(number)d %(collection)s!"
+
+#: ssAppMain.py:702
+msgid "Close"
+msgstr "Fechar"
+
+#: ssAppMain.py:717
+msgid "Game result"
+msgstr "Resultado da partida"
+
+#: ssAppMain.py:718
+#, python-format
+msgid "Final score: %(score)d"
+msgstr "Pontuação final: %(score)d"
+
+#: ssAppMain.py:720
+#, python-format
+msgid "New high score! Plus %(distance)d (last: %(last)d)"
+msgstr "Novo recorde! Mais %(distance)d (último: %(last)d)"
+
+#: ssAppMain.py:731
+#, python-format
+msgid "This game lasted for %(time)s."
+msgstr "Esta partida durou %(time)s."
+
+#: ssAppMain.py:732
+#, python-format
+msgid "You reached level %(level)d."
+msgstr "Você alcançou o nível %(level)d."
+
+#: ssAppMain.py:752
+msgid "Score posting"
+msgstr "Envio de pontuação"
+
+#: ssAppMain.py:752
+msgid "Do you want to post this score to the scoreboard?"
+msgstr "Você quer enviar esta pontuação para o placar?"
+
+#: ssAppMain.py:754
+msgid "Please input your name."
+msgstr "Digite seu nome."
+
+#: ssAppMain.py:755
+msgid "Name entry"
+msgstr "Entrada do nome"
+
+#: ssAppMain.py:764
+#, python-format
+msgid "This build of %(gamename)s does not support score posting. Sorry!"
+msgstr "Esta versão do %(gamename)s não suporta o envio de pontuações. Desculpe!"
+
+#: ssAppMain.py:768
+#, python-format
+msgid "There was an error while posting your score (%(error)s). Please try again later."
+msgstr "Houve um erro ao enviar sua pontuação (%(error)s). Tente novamente mais tarde."
+
+#: ssAppMain.py:773
+msgid "Your score was posted, but you were not ranked in. Better luck next time!"
+msgstr "Sua pontuação foi enviada, mas você não entrou no ranking. Mais sorte na próxima!"
+
+#: ssAppMain.py:776
+#, python-format
+msgid "Congratulations! Your score has ranked in position %(pos)d! Keep up your great work!"
+msgstr "Parabéns! Sua pontuação ficou na posição %(pos)d! Continue com o ótimo trabalho!"
+
+#: ssAppMain.py:818
+msgid "Yes"
+msgstr "Sim"
+
+#: ssAppMain.py:819
+msgid "No"
+msgstr "Não"
+
+#: ssAppMain.py:876
+msgid "Update downloading is still in progress"
+msgstr "O download da atualização ainda está em andamento"
+
+#: ssAppMain.py:878
+msgid "Forcefully shutdown"
+msgstr "Forçar encerramento"
+
+#: ssAppMain.py:886
+msgid "Download job has ended! Press enter to close the application."
+msgstr "O download terminou! Aperte Enter para fechar o aplicativo."
+
+#: ssAppMain.py:898
+msgid "Choose 'Forcefully shutdown' or alt+f4 to abort the download."
+msgstr "Escolha 'Forçar encerramento' ou Alt+F4 para cancelar o download."
+
+#: ssAppMain.py:931
+#, python-format
+msgid "The changelog file written in the selected language doesn't seem to exist. If you can write one and contribute, please create %(filename)s and contact the developer."
+msgstr "O arquivo de registro de alterações no idioma selecionado parece não existir. Se você puder escrever um e contribuir, crie o arquivo %(filename)s e entre em contato com o desenvolvedor."
+
+#: ssAppMain.py:936
+msgid "Changelog"
+msgstr "Registro de alterações"
