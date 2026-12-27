@@ -1,0 +1,51 @@
+Registro de alterações do Screaming Strike 2
+13/06/2022 Versão 2.07
+(1) Adicionadas novas configurações de idioma contribuídas, Vietnamita (#41).
+
+12/12/2021 Versão 2.06
+(1) Adicionadas novas vozes de itens e gritos contribuídos (#18, #19).
+(2) Adicionado um novo modo de jogo, fardo (#21).
+(3) O binário da versão Mac agora é assinado e notarizado, então a execução não deve mais ser bloqueada pelos sistemas mais novos.
+
+07/08/2019 Versão 2.05
+(1) Corrigido um erro que fazia o jogo travar quando você conseguia impulsos duplicados demais (#13).
+
+08/07/2019 Versão 2.04
+(1) Se conseguisse obter o idioma do sistema e o idioma obtido não existisse no jogo, o jogo travava. Corrigi o problema.
+(2) O jogo agora detecta modificação ilegal de pontuação, como hack de memória. Se sua pontuação final for detectada como "hackeada", o processo de envio da pontuação será totalmente pulado. Me avise se for detectado por engano (embora eu duvide muito).
+(3) Depois que você passava do nível 20, mais ou menos, o número de alvos exigidos para o próximo nível inflava ridiculamente, então coloquei um limite.
+(4) A opção "Coleção" no menu principal agora mostra quantas coleções você desbloqueou, de todas as disponíveis.
+
+15/06/2019 Versão 2.03
+(1) Mudado o compilador Python usado. Isso deve ter matado o erro mais irritante, que impedia o jogo de rodar.
+(2) Corrigido um incômodo ao jogar usando SAPI5. Além disso, agora suporta a tecla Ctrl para interromper a fala (#8, #11).
+(3) Alterado para que os modos de jogo no registro sejam traduzidos (#9).
+
+09/06/2019 Versão 2.02
+(1) Devido à mudança do local dos dados na última versão, as configurações do jogo não eram salvas corretamente. Esta versão corrige esse erro (#7).
+
+06/06/2019 Versão 2.01
+A partir desta versão, a versão de Windows será distribuída como um aplicativo de 32 bits. Espero que isso resolva vários problemas que impediam o jogo de rodar. Por favor, por favor.
+Não faço a menor ideia sobre isso, mas aparentemente o jogo às vezes se recusa a rodar sem mostrar erro nenhum. Se acontecer com muita frequência, vou pensar em uma solução alternativa, então me avise.
+(1) Corrigido um erro que mostrava apenas as 10 melhores pontuações ao ver os placares no visualizador embutido (#1).
+(2) Corrigidos alguns erros de digitação na tradução japonesa (#2).
+(3) Corrigido um erro em que os jogadores conseguiam enviar pontuações com o nome em branco (#3).
+(4) Eu esqueci de mencionar o item de vida extra nos leia-me em japonês e inglês, então adicionei (#4).
+(5) Corrigido um erro em que o efeito de penetração não era aplicado de verdade, independentemente de estar ativo (#5).
+(6) Corrigido um erro em que zerar as pontuações máximas fazia o jogo travar na hora (#6).
+(7) Um novo idioma, "Turco", foi adicionado. Eu esperava que o primeiro fosse Espanhol, mas ainda não é. Talvez eu deva pedir a alguém.
+(8) Gritos adicionados / alterados.
+(9) Ouvi que a música tocava de forma estranha em certos ambientes, então tentei mudar o método de reprodução.
+(10) Apertar a tecla S durante a partida agora fala sua pontuação atual.
+(11) A velocidade de retorno do tom da música ficou um pouquinho mais lenta.
+(12) Eliminados os itens muito, muito lentos. Indiretamente, isso significa que os itens ruins aparecem numa porcentagem um tiquinho menor.
+(13) Quando os efeitos de Lentidão ou Impulso estão ativos e a velocidade do seu soco é afetada, você percebe isso ouvindo o som dos seus socos.
+(14) Adicionadas duas novas vozes de anúncio de itens: "Eric, o Malvado" e "Sophie".
+(15) Quando um efeito de destruição é acionado e os itens são destruídos, os itens bons são tratados como se tivessem sido obtidos, e os itens ruins como se tivessem sido destruídos. Se você ganhar uma destruição por causa dessa destruição, ganhará uma destruição guardada que te protege automaticamente de ser atacado. Hmm. Complicado.
+(16) Apertar a tecla Tab durante a partida agora pausa o jogo. Na pausa, você pode conferir as estatísticas atuais da partida.
+(17) Na tela de resultado, agora você pode conferir a duração da partida e o nível que alcançou.
+(18) Se o jogo travar por algum motivo, agora ele mostra uma caixa de diálogo antes de fechar. Eu não sabia como fazer isso; alguém me ensinou. Obrigado.
+(19) Percebi que os usuários de Mac perdiam os dados de progresso sempre que atualizavam o jogo e substituíam o pacote do aplicativo. Então, mudei o local onde os dados são salvos para o diretório de dados do aplicativo. Embora a verificação/correção de compatibilidade esteja implementada para Windows, os usuários de Mac não podem usar a correção automática porque é preciso substituir o aplicativo antes disso. Aceite a exclusão ou, usando o terminal, entre em screamingStrike2.app/Content/Resources/data e faça
+mkdir "/Users/yourusername/Library/Application Support"
+cp *.dat "/Users/yourusername/Library/Application Support"
+para resgatar seu progresso manualmente.
